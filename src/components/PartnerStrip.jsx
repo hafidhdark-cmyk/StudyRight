@@ -3,7 +3,7 @@ import { content } from '../content';
 import Icon from './Icon';
 
 export default function PartnerStrip() {
-  const photo = content.partner?.photo;
+  const photos = Array.isArray(content.partner?.photos) ? content.partner.photos : [];
 
   return (
     <section className="py-16 md:py-20 bg-white border-y border-gray-100">
@@ -35,29 +35,34 @@ export default function PartnerStrip() {
           </div>
         </div>
 
-        {/* Partner Management Photo Card */}
-        {photo && (
-          <div className="mt-10 md:mt-12 max-w-3xl mx-auto">
-            <figure className="bg-white rounded-3xl p-2.5 sm:p-3.5 border border-gray-200/90 shadow-premium flex flex-col">
-              <div className="w-full aspect-[4/3] rounded-2xl bg-stone-100 flex items-center justify-center overflow-hidden ring-1 ring-black/5">
-                <img
-                  src={photo.src}
-                  alt={photo.alt}
-                  width={photo.width}
-                  height={photo.height}
-                  loading="lazy"
-                  className="w-full h-full object-contain"
-                />
-              </div>
-              <figcaption className="pt-4 pb-2 px-2.5 flex items-center justify-center gap-3 text-center">
-                <div className="w-9 h-9 rounded-xl bg-[#FFF7ED] border border-[#F27A2E]/30 text-[#C25212] flex items-center justify-center shrink-0">
-                  <Icon name="Briefcase" className="w-4 h-4" />
+        {/* Partner Management & Showroom Visits */}
+        {photos.length > 0 && (
+          <div className="mt-10 md:mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-5xl mx-auto">
+            {photos.map((photo, idx) => (
+              <figure
+                key={idx}
+                className="bg-white rounded-3xl p-2.5 sm:p-3.5 border border-gray-200/90 shadow-premium flex flex-col"
+              >
+                <div className="w-full aspect-[4/3] rounded-2xl bg-stone-100 flex items-center justify-center overflow-hidden ring-1 ring-black/5">
+                  <img
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={photo.width}
+                    height={photo.height}
+                    loading="lazy"
+                    className="w-full h-full object-contain"
+                  />
                 </div>
-                <span className="text-base font-medium text-[#2B2B2B] leading-relaxed text-left sm:text-center">
-                  {photo.caption}
-                </span>
-              </figcaption>
-            </figure>
+                <figcaption className="pt-4 pb-2 px-2.5 flex items-start gap-3 flex-grow">
+                  <div className="w-9 h-9 rounded-xl bg-[#FFF7ED] border border-[#F27A2E]/30 text-[#C25212] flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon name="Briefcase" className="w-4 h-4" />
+                  </div>
+                  <span className="text-base font-medium text-[#2B2B2B] leading-relaxed">
+                    {photo.caption}
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         )}
       </div>

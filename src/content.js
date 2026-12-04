@@ -25,14 +25,24 @@ export const content = {
     regNumber: "9553810",
     logo: "/toluwalase-logo.png",
     description: "Transportation • Logistics • General Merchandise • Business Services",
-    photo: {
-      src: "/media/toluwalase-bajaj.jpg",
-      width: 1280,
-      height: 960,
-      alt: "Toluwalase Tricycle Multibliz Limited management team standing with a Bajaj sales representative around a conference room table",
-      caption:
-        "Toluwalase Tricycle Multibliz Limited management meeting with a Bajaj sales representative",
-    },
+    photos: [
+      {
+        src: "/media/toluwalase-bajaj.jpg",
+        width: 1280,
+        height: 960,
+        alt: "Toluwalase Tricycle Multibliz Limited management team standing with a Bajaj sales representative around a conference room table",
+        caption:
+          "Toluwalase Tricycle Multibliz Limited management meeting with a Bajaj sales representative",
+      },
+      {
+        src: "/media/toluwalase-bajaj-showroom.jpg",
+        width: 768,
+        height: 576,
+        alt: "Toluwalase Tricycle Multibliz Limited team wearing blue branded caps at a Bajaj and DAG showroom display",
+        caption:
+          "Toluwalase Tricycle Multibliz Limited team during a showroom visit with Bajaj / DAG representatives",
+      },
+    ],
   },
 
   // Physical office address
@@ -201,6 +211,66 @@ export const content = {
         icon: "ShieldCheck",
       },
     ],
+    fleet: {
+      title: "Tricycle Options Available Through Toluwalase Multi Blitz",
+      passenger: {
+        badge: "Passenger Fleet",
+        title: "Commercial Passenger Tricycles",
+        description:
+          "Yellow passenger tricycles inspected and ready for daily commercial transit under structured hire-purchase terms.",
+        videoSrc: "/media/toluwalase-passenger-fleet.mp4",
+        posterSrc: "/media/toluwalase-passenger-poster.jpg",
+        width: 360,
+        height: 640,
+        whatsappPrompt:
+          "Hello StudyRight, I am interested in the Passenger Tricycle installment plan with Toluwalase Multi Blitz. Please share requirements and available units.",
+      },
+      cargo: {
+        badge: "Cargo & Logistics",
+        title: "Caged Load & Cargo Tricycles",
+        description:
+          "Heavy-duty cargo tricycles fitted with a steel bed and enclosed wire load cage for market haulage, farms, and delivery businesses.",
+        whatsappPrompt:
+          "Hello StudyRight, I am interested in the Caged Load / Cargo Tricycle installment plan with Toluwalase Multi Blitz. Please share requirements and available units.",
+        angles: [
+          {
+            label: "Front 3/4",
+            src: "/media/toluwalase-cargo-front-angle.jpg",
+            width: 1024,
+            height: 768,
+            alt: "Front three-quarter view of orange commercial caged load tricycle in warehouse",
+          },
+          {
+            label: "Side",
+            src: "/media/toluwalase-cargo-side.jpg",
+            width: 1024,
+            height: 768,
+            alt: "Right side elevation of commercial caged load tricycle showing cargo bed and cab",
+          },
+          {
+            label: "Front",
+            src: "/media/toluwalase-cargo-front.jpg",
+            width: 768,
+            height: 1024,
+            alt: "Front cab view of commercial load tricycle showing windshield wiper and dual headlamps",
+          },
+          {
+            label: "Rear 3/4",
+            src: "/media/toluwalase-cargo-rear-angle.jpg",
+            width: 1024,
+            height: 768,
+            alt: "Rear three-quarter view of commercial caged load tricycle showing rear mesh enclosure",
+          },
+          {
+            label: "Rear",
+            src: "/media/toluwalase-cargo-rear.jpg",
+            width: 768,
+            height: 1024,
+            alt: "Direct rear view of double-door steel mesh cargo cage on load tricycle",
+          },
+        ],
+      },
+    },
     whatsappPrompt:
       "Hello StudyRight, I am interested in your Tricycle Installment ('Ride Now, Pay Small Small') plan. Please share the requirements and available units.",
   },
