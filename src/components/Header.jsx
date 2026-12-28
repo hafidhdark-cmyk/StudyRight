@@ -59,12 +59,12 @@ export default function Header() {
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-8" aria-label="Main Navigation">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-6" aria-label="Main Navigation">
             {content.navigation.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
-                className="text-sm font-semibold text-[#2B2B2B] hover:text-[#C25212] transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#C25212] hover:after:w-full after:transition-all after:duration-200"
+                className="text-sm font-semibold text-[#2B2B2B] hover:text-[#C25212] transition-colors py-1 whitespace-nowrap relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#C25212] hover:after:w-full after:transition-all after:duration-200"
               >
                 {item.label}
               </a>

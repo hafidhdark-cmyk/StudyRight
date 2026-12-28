@@ -31,6 +31,10 @@ import {
   Pause,
   Volume2,
   VolumeX,
+  HeartHandshake,
+  Users,
+  Home,
+  Quote,
 } from 'lucide-react';
 
 const icons = {
@@ -65,6 +69,10 @@ const icons = {
   Pause,
   Volume2,
   VolumeX,
+  HeartHandshake,
+  Users,
+  Home,
+  Quote,
 };
 
 export default function Icon({ name, className = 'w-5 h-5', ...props }) {

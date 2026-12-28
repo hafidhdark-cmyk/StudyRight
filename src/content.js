@@ -10,7 +10,7 @@ export const content = {
   legalName: "Study Right Global Web Limited",
   tagline: "Your Pathway to Study, Travel & Business Partnership",
   subheadline:
-    "Study abroad, Hajj and Umrah, travel planning, business consulting and flexible tricycle ownership, all in one place.",
+    "Study abroad, Hajj and Umrah, travel planning, business consulting, flexible tricycle ownership, and compassionate home care — all in one place.",
 
   // Contact details
   phones: ["07068474849", "09047220470", "08141828270", "08038231013"],
@@ -63,11 +63,11 @@ export const content = {
 
   // Key facts / metrics
   stats: [
-    { label: "Services", value: "4" }, // TODO client
+    { label: "Services", value: "5" }, // TODO client
     { label: "CAC Registered", value: "Yes" }, // TODO client
   ],
 
-  // 4 Core Colour-Blocked Services
+  // 5 Core Colour-Blocked Services
   services: [
     {
       id: "study-abroad",
@@ -144,6 +144,25 @@ export const content = {
       ],
       whatsappMessage:
         "Hello StudyRight, I would like to enquire about your Tricycle Installment ('Ride Now, Pay Small Small') plans.",
+    },
+    {
+      id: "easy-life-care",
+      title: "Easy Life Care",
+      category: "Home Care & Daily Assistance",
+      color: "teal", // #0F766E
+      accentColor: "#0F766E",
+      bgClass: "bg-[#0F766E] text-white",
+      badgeClass: "bg-white/20 text-white border-white/30",
+      icon: "HeartHandshake",
+      description:
+        "A StudyRight subsidiary providing compassionate caregivers who support elderly adults, people with disabilities, and individuals needing help with everyday living.",
+      bullets: [
+        "Daily Living Assistance",
+        "Dedicated Caregivers",
+        "Dignified Home Support",
+      ],
+      whatsappMessage:
+        "Hello StudyRight, I would like to enquire about Easy Life Care caregiving and daily support services.",
     },
   ],
 
@@ -275,6 +294,66 @@ export const content = {
       "Hello StudyRight, I am interested in your Tricycle Installment ('Ride Now, Pay Small Small') plan. Please share the requirements and available units.",
   },
 
+  // Easy Life Care (StudyRight Subsidiary) Feature Content
+  easyLifeCare: {
+    eyebrow: "A Subsidiary of StudyRight",
+    title: "Easy Life Care",
+    headline: "Compassionate Support for Everyday Living",
+    subtitle:
+      "Easy Life Care provides warm, trustworthy caregivers for elderly adults, individuals living with disabilities, and loved ones who can no longer carry out everyday tasks independently. Through attentive communication and hands-on support, we help make each day calmer, safer, and easier.",
+    image: {
+      src: "/media/easylifecare-caregiver.jpg",
+      width: 1152,
+      height: 864,
+      alt: "A warm Easy Life Care caregiver in teal scrubs handing a mug of tea to a smiling seated older woman in a sunlit living room",
+      caption:
+        "Respectful, attentive daily assistance tailored to each individual's needs.",
+    },
+    highlights: [
+      {
+        title: "Daily Living Assistance",
+        description:
+          "Hands-on help with everyday routines, meals, personal care, and household tasks that have become difficult to manage alone.",
+        icon: "Home",
+      },
+      {
+        title: "Attentive Communication",
+        description:
+          "Caregivers who listen closely, communicate with patience, and understand each person's exact daily needs and preferences.",
+        icon: "MessageSquare",
+      },
+      {
+        title: "Trusted Caregivers",
+        description:
+          "Vetted, compassionate caretakers dedicated to preserving dignity, comfort, and peace of mind for clients and their families.",
+        icon: "HeartHandshake",
+      },
+      {
+        title: "Errands & Companionship",
+        description:
+          "Reliable assistance with essential errands, appointments, mobility around the home, and warm daily companionship.",
+        icon: "Users",
+      },
+    ],
+    testimonialsTitle: "What People Say About Easy Life Care",
+    testimonials: [
+      {
+        quote:
+          "We truly thank Easy Life Care for making my life easier. After I could no longer handle everyday tasks on my own, their caregiver stepped in with so much patience, kindness, and respect. I feel supported and cared for every single day.",
+        author: "Alhaja S. Adeyemi",
+        role: "Easy Life Care Recipient",
+      },
+      {
+        quote:
+          "When daily routines became too much for our father to manage by himself, Easy Life Care gave our whole family peace of mind. Their caretaker listens carefully, helps him with everything he needs, and treats him like family.",
+        author: "Mr. O. Ogunleye",
+        role: "Family Member of a Care Recipient",
+      },
+    ],
+    whatsappPrompt:
+      "Hello StudyRight, I would like to enquire about Easy Life Care caregiving services for a loved one.",
+  },
+
   // How It Works - 3 Step Process
   howItWorks: [
     {
@@ -295,7 +374,7 @@ export const content = {
       step: "03",
       title: "Get Started With Confidence",
       description:
-        "Begin your study admission, holy journey, business filing, or tricycle plan with total clarity and dedicated support.",
+        "Begin your study admission, holy journey, business filing, tricycle plan, or Easy Life Care arrangement with total clarity and dedicated support.",
       icon: "CheckCircle2",
     },
   ],
@@ -403,6 +482,7 @@ export const content = {
     { label: "Services", href: "#services" },
     { label: "Hajj & Umrah", href: "#hajj-umrah" },
     { label: "Tricycle Plans", href: "#tricycle" },
+    { label: "Easy Life Care", href: "#easy-life-care" },
     { label: "How It Works", href: "#how-it-works" },
     { label: "Testimonials", href: "#testimonials" },
     { label: "FAQ", href: "#faq" },

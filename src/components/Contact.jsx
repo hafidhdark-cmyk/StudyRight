@@ -18,6 +18,7 @@ export default function Contact() {
     'Travel Planning',
     'Business Consulting',
     'Tricycle Installment',
+    'Easy Life Care',
   ];
 
   const handleSubmit = (e) => {
@@ -54,7 +55,7 @@ export default function Contact() {
             Get in Touch With Our Team
           </h2>
           <p className="mt-3 text-base text-gray-600">
-            Have questions about admissions, pilgrimage schedules, corporate registration, or tricycle plans? We are ready to assist you.
+            Have questions about admissions, pilgrimage schedules, corporate registration, tricycle plans, or Easy Life Care? We are ready to assist you.
           </p>
         </div>
 
@@ -276,7 +277,7 @@ export default function Contact() {
                   <textarea
                     id="message"
                     rows={4}
-                    placeholder="Tell us about the school, country of interest, pilgrimage season, business entity, or tricycle inquiry..."
+                    placeholder="Tell us about the school, country of interest, pilgrimage season, business entity, tricycle inquiry, or care needs..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#0C6BA8] focus:ring-2 focus:ring-[#0C6BA8]/20 text-base font-medium text-[#2B2B2B] placeholder-gray-400 outline-none transition-all resize-none"

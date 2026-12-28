@@ -5,6 +5,7 @@ import Services from './components/Services';
 import Gallery from './components/Gallery';
 import HajjUmrah from './components/HajjUmrah';
 import Tricycle from './components/Tricycle';
+import EasyLifeCare from './components/EasyLifeCare';
 import HowItWorks from './components/HowItWorks';
 import PartnerStrip from './components/PartnerStrip';
 import Testimonials from './components/Testimonials';
@@ -39,7 +40,10 @@ export default function App() {
         {/* 6. Tricycle Feature */}
         <Tricycle />
 
-        {/* 7. How It Works */}
+        {/* 7. Easy Life Care Subsidiary Feature */}
+        <EasyLifeCare />
+
+        {/* 8. How It Works */}
         <HowItWorks />
 
         {/* 8. Partner Strip */}

@@ -16,7 +16,7 @@ export default function HowItWorks() {
             How It Works
           </h2>
           <p className="mt-3 text-base text-gray-600">
-            A clear, dependable process whether you are applying for university abroad, embarking on Umrah, or financing a commercial tricycle.
+            A clear, dependable process whether you are applying for university abroad, embarking on Umrah, financing a commercial tricycle, or arranging Easy Life Care support.
           </p>
         </div>
 

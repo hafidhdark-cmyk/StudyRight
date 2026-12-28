@@ -24,7 +24,7 @@ export default function Footer() {
               />
             </div>
             <p className="text-sm text-gray-300 leading-relaxed max-w-sm font-normal">
-              {content.tagline}. Providing reliable educational advisory, pilgrimage logistics, business registration, and tricycle financing across Nigeria.
+              {content.tagline}. Providing reliable educational advisory, pilgrimage logistics, business registration, tricycle financing, and Easy Life Care home support across Nigeria.
             </p>
             <div className="text-xs text-gray-300 font-medium">
               {content.legalName} | {content.licences[0]?.number || "RC 9315987"}
@@ -149,6 +149,8 @@ export default function Footer() {
             <span>Corporate Services</span>
             <span aria-hidden="true">•</span>
             <span>Tricycle Hire-Purchase</span>
+            <span aria-hidden="true">•</span>
+            <span>Easy Life Care</span>
           </div>
         </div>
       </div>

@@ -6,6 +6,8 @@ import Icon from './Icon';
 import WhatsAppIcon from './WhatsAppIcon';
 
 export default function Services() {
+  const isFiveCards = content.services.length === 5;
+
   return (
     <section id="services" className="scroll-mt-20 md:scroll-mt-24 py-16 md:py-24 bg-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -18,25 +20,44 @@ export default function Services() {
             Our Core Services
           </h2>
           <p className="mt-3 text-base text-gray-600">
-            Tailored travel, pilgrimage, corporate registration, and asset financing designed to help Nigerians thrive.
+            Tailored travel, pilgrimage, corporate registration, asset financing, and compassionate home care designed to support individuals and families.
           </p>
         </div>
 
-        {/* 4 Colour-Blocked Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-6">
+        {/* Balanced Colour-Blocked Cards Grid (3-over-2 bento on lg when 5 cards, 4-col otherwise) */}
+        <div
+          className={`grid grid-cols-1 md:grid-cols-2 gap-6 ${
+            isFiveCards ? 'lg:grid-cols-6' : 'lg:grid-cols-4'
+          }`}
+        >
           {content.services.map((service, index) => {
             const isYellow = service.color === 'yellow';
             const isOrange = service.color === 'orange';
             const isBlue = service.color === 'blue';
-            
-            // AA-compliant background colors for white text contrast >= 4.5:1
+            const isTeal = service.color === 'teal';
+
+            // AA-compliant background colors for contrast >= 4.5:1
             let cardBgClass = service.bgClass;
             if (isOrange) {
-              cardBgClass = 'bg-[#C25212] text-white'; // 4.66:1 contrast against white text (passes WCAG AA)
+              cardBgClass = 'bg-[#C25212] text-white'; // 4.66:1 contrast against white text
             } else if (isBlue) {
-              cardBgClass = 'bg-[#0F74B3] text-white'; // 5.37:1 contrast against white text (passes WCAG AA)
+              cardBgClass = 'bg-[#0F74B3] text-white'; // 5.37:1 contrast against white text
             } else if (isYellow) {
-              cardBgClass = 'bg-[#FFD92E] text-[#2B2B2B]'; // 10.26:1 contrast with #2B2B2B (passes WCAG AAA)
+              cardBgClass = 'bg-[#FFD92E] text-[#2B2B2B]'; // 10.26:1 contrast with #2B2B2B
+            } else if (isTeal) {
+              cardBgClass = 'bg-[#0F766E] text-white'; // 5.47:1 contrast against white text
+            }
+
+            // Balanced span for 5-card grid: 3 equal on top row, 2 wider on bottom row; 5th spans full on md
+            let spanClass = '';
+            if (isFiveCards) {
+              if (index < 3) {
+                spanClass = 'lg:col-span-2';
+              } else if (index === 3) {
+                spanClass = 'lg:col-span-3';
+              } else {
+                spanClass = 'md:col-span-2 lg:col-span-3';
+              }
             }
 
             const textColor = isYellow ? 'text-[#2B2B2B]' : 'text-white';
@@ -53,9 +74,9 @@ export default function Services() {
                 initial={{ opacity: 0, y: 25 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.45, delay: index * 0.1 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
                 whileHover={{ y: -6, transition: { duration: 0.2 } }}
-                className={`rounded-3xl p-6 sm:p-7 flex flex-col justify-between shadow-premium transition-shadow relative overflow-hidden ${cardBgClass}`}
+                className={`rounded-3xl p-6 sm:p-7 flex flex-col justify-between shadow-premium transition-shadow relative overflow-hidden ${cardBgClass} ${spanClass}`}
               >
                 {/* Decorative background glow circle */}
                 <div
@@ -65,14 +86,14 @@ export default function Services() {
 
                 <div>
                   {/* Category Pill & Icon */}
-                  <div className="flex items-center justify-between mb-6">
+                  <div className="flex items-center justify-between gap-2 mb-6">
                     <span
                       className={`text-[11px] font-bold tracking-wide uppercase px-2.5 py-1 rounded-full border ${service.badgeClass}`}
                     >
                       {service.category}
                     </span>
                     <div
-                      className={`w-12 h-12 rounded-2xl flex items-center justify-center ${bulletBg}`}
+                      className={`w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 ${bulletBg}`}
                     >
                       <Icon name={service.icon} className={`w-6 h-6 ${textColor}`} />
                     </div>
@@ -82,7 +103,7 @@ export default function Services() {
                   <h3 className={`text-xl font-bold tracking-tight mb-2.5 ${textColor}`}>
                     {service.title}
                   </h3>
-                  <p className={`text-sm leading-relaxed mb-6 font-medium ${subTextColor}`}>
+                  <p className={`text-sm sm:text-base leading-relaxed mb-6 font-medium ${subTextColor}`}>
                     {service.description}
                   </p>
 
