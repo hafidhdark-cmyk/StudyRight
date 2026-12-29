@@ -55,7 +55,7 @@ All client-facing copy, contact information, service offerings, packages, and se
 - **Licences**: `licences: [{ label: "CAC Registered", number: "RC 9315987" }]`
 - **Phone Numbers**: `phones: ["07068474849", "09047220470", "08141828270", "08038231013"]`
 - **WhatsApp Direct Line**: `whatsappNumber: "2347068474849"` (in international format without `+`)
-- **Email Address**: `email: "Olaqrightstudy26@gmail.com"`
+- **Email Addresses**: `email: "info@studyright.ng"` and `emails: [{ label: "StudyRight", address: "info@studyright.ng" }, { label: "Easy Life Care", address: "care@studyright.ng" }]`
 - **Physical Address**: `address: "10/11 Tagoe Street, Oke-Ilewo, Abeokuta, Ogun State"`
 - **Partner Entity**: `partner: { name: "Toluwalase Multi Blitz", legalName: "Toluwalase Tricycle Multibliz Limited", regNumber: "9553810", ... }`
 

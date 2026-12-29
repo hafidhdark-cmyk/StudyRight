@@ -15,7 +15,11 @@ export const content = {
   // Contact details
   phones: ["07068474849", "09047220470", "08141828270", "08038231013"],
   whatsappNumber: "2347068474849", // international format, no plus sign
-  email: "Olaqrightstudy26@gmail.com",
+  email: "info@studyright.ng",
+  emails: [
+    { label: "StudyRight", address: "info@studyright.ng" },
+    { label: "Easy Life Care", address: "care@studyright.ng" },
+  ],
 
   // Visual branding
   logo: "/studyright-logo.png",
@@ -298,6 +302,7 @@ export const content = {
   easyLifeCare: {
     eyebrow: "A Subsidiary of StudyRight",
     title: "Easy Life Care",
+    email: "care@studyright.ng",
     headline: "Compassionate Support for Everyday Living",
     subtitle:
       "Easy Life Care provides warm, trustworthy caregivers for elderly adults, individuals living with disabilities, and loved ones who can no longer carry out everyday tasks independently. Through attentive communication and hands-on support, we help make each day calmer, safer, and easier.",

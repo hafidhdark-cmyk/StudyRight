@@ -70,10 +70,23 @@ export default function Footer() {
             </p>
             <div className="pt-2 text-xs text-gray-300 space-y-3">
               <div>
-                <span className="text-gray-400">Email:</span>{' '}
-                <a href={`mailto:${content.email}`} className="text-gray-200 hover:text-[#FFD92E] transition-colors py-1 inline-block min-h-[44px]">
-                  {content.email}
-                </a>
+                <span className="text-gray-400 block mb-1">Official Emails:</span>
+                <div className="flex flex-col gap-0.5">
+                  {(content.emails && content.emails.length > 0
+                    ? content.emails
+                    : [{ label: content.businessName, address: content.email }]
+                  ).map((item, idx) => (
+                    <a
+                      key={idx}
+                      href={`mailto:${item.address}`}
+                      className="inline-flex items-center gap-2 text-sm text-gray-200 hover:text-[#FFD92E] transition-colors py-1 min-h-[44px] break-all"
+                    >
+                      <Icon name="Mail" className="w-3.5 h-3.5 text-gray-400 shrink-0" />
+                      <span className="font-medium">{item.address}</span>
+                      <span className="text-[11px] text-gray-400 shrink-0">({item.label})</span>
+                    </a>
+                  ))}
+                </div>
               </div>
 
               <div>

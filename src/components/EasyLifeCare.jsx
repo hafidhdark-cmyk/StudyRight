@@ -69,6 +69,18 @@ export default function EasyLifeCare() {
                 <Icon name="ArrowRight" className="w-4 h-4 text-[#0F766E]" />
               </a>
             </div>
+
+            {care.email && (
+              <div className="pt-1">
+                <a
+                  href={`mailto:${care.email}`}
+                  className="inline-flex items-center gap-2 min-h-[44px] text-sm sm:text-base font-semibold text-[#0F766E] hover:text-[#115E59] hover:underline"
+                >
+                  <Icon name="Mail" className="w-4 h-4 shrink-0" />
+                  <span>Email Easy Life Care: {care.email}</span>
+                </a>
+              </div>
+            )}
           </div>
 
           {/* Right Framed Editorial Photo */}

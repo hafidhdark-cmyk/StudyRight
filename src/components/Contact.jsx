@@ -101,20 +101,48 @@ export default function Contact() {
                 })}
               </div>
 
-              {/* Email Address */}
+              {/* Email Addresses */}
               <div className="pt-4 border-t border-stone-200">
                 <div className="text-xs font-bold uppercase tracking-wider text-gray-600 mb-2">
-                  Official Email
+                  Official Emails
                 </div>
-                <a
-                  href={`mailto:${content.email}`}
-                  className="flex items-center gap-3 text-sm sm:text-base font-bold text-[#2B2B2B] hover:text-[#C25212] transition-colors group p-2 rounded-xl hover:bg-white break-all"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-white border border-gray-200 flex items-center justify-center text-[#C25212] group-hover:bg-[#C25212] group-hover:text-white transition-colors shrink-0">
-                    <Icon name="Mail" className="w-5 h-5" />
-                  </div>
-                  <span>{content.email}</span>
-                </a>
+                <div className="space-y-1.5">
+                  {(content.emails && content.emails.length > 0
+                    ? content.emails
+                    : [{ label: content.businessName, address: content.email }]
+                  ).map((item, idx) => {
+                    const isCare = item.address.toLowerCase().startsWith('care@');
+                    return (
+                      <a
+                        key={idx}
+                        href={`mailto:${item.address}`}
+                        className="flex items-center justify-between gap-3 text-sm sm:text-base font-bold text-[#2B2B2B] hover:text-[#C25212] transition-colors group p-2 rounded-xl hover:bg-white min-h-[48px]"
+                      >
+                        <div className="flex items-center gap-3 min-w-0">
+                          <div
+                            className={`w-10 h-10 rounded-xl bg-white border border-gray-200 flex items-center justify-center transition-colors shrink-0 ${
+                              isCare
+                                ? 'text-[#0F766E] group-hover:bg-[#0F766E] group-hover:text-white'
+                                : 'text-[#C25212] group-hover:bg-[#C25212] group-hover:text-white'
+                            }`}
+                          >
+                            <Icon name="Mail" className="w-5 h-5" />
+                          </div>
+                          <span className="break-all">{item.address}</span>
+                        </div>
+                        <span
+                          className={`inline-flex items-center text-[11px] font-bold px-2.5 py-0.5 rounded-full border shrink-0 ${
+                            isCare
+                              ? 'bg-teal-50 text-[#0F766E] border-teal-200'
+                              : 'bg-orange-50 text-[#C25212] border-orange-200'
+                          }`}
+                        >
+                          {item.label}
+                        </span>
+                      </a>
+                    );
+                  })}
+                </div>
               </div>
 
               {/* WhatsApp Quick Chat */}
